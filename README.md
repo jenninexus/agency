@@ -2,13 +2,13 @@
 
 ![AI Agent Agency](resources/images/banner.jpg)
 
-# AI Agent Agency
+# AI Agent Agency ✨
 
 ### *Your Virtual Development Team in a High-Rise Penthouse Studio*
 
-[![Framework](https://img.shields.io/badge/Framework-AI%20Agent%20Agency-9D4EDD?style=for-the-badge)](.)
-[![License](https://img.shields.io/badge/License-MIT-00D4FF?style=for-the-badge)](LICENSE)
-[![Agents](https://img.shields.io/badge/Agents-Template-FF6B6B?style=for-the-badge)](mcp.example.json)
+[![Framework](https://img.shields.io/badge/Framework-AI%20Agent%20Agency-6b3db5?style=flat-square&labelColor=1a1a2e)](.)
+[![License](https://img.shields.io/badge/License-MIT-176079?style=flat-square&labelColor=1a1a2e)](LICENSE)
+[![Agents](https://img.shields.io/badge/Agents-Template-9a3652?style=flat-square&labelColor=1a1a2e)](mcp.example.json)
 
 **Enterprise-quality consistency. Zero labor cost. No white backgrounds.**
 
@@ -521,6 +521,19 @@ The AI Agent Agency isn't just organization—it's a mindset:
 
 ---
 
+## Works well with
+
+| Seed | Together |
+|---|---|
+| [Voice Seed](https://github.com/jenninexus/voice-seed) | Give each agent its own way of speaking. |
+| [Bot Seed](https://github.com/jenninexus/bot-seed) | Bring your agents into Discord. |
+| [Theme Designer](https://github.com/jenninexus/theme-designer) | Choose colors for your team or project. |
+| [Dashboard](https://github.com/jenninexus/dashboard) | Keep a private dashboard beside your agent workspace. |
+
+See all seven on the [public seed network](https://github.com/jenninexus#public-seed-network). Each one works on its own.
+
+---
+
 ## Contributing
 
 This framework is designed to be adapted:
@@ -536,10 +549,10 @@ This framework is designed to be adapted:
 
 MIT — use, fork, customize
 
-If this helps you build better agent teams:
+If you enjoyed this repo: ✨
 
-[Star this repo](https://github.com/jenninexus/agency) · [Links](https://jenninexus.com/links) · [Patreon](https://www.patreon.com/c/JenniNexus) · [Paypal](https://paypal.me/jenninexus)
+[Star this repo](https://github.com/jenninexus/agency) · [Links](https://jenninexus.com/links) · [Patreon](https://www.patreon.com/c/JenniNexus) · [PayPal](https://paypal.me/jenninexus)
 
-Published by [Jenni](https://github.com/jenninexus) at [Monofinity Studio](https://github.com/monofinitystudio).
+Made with 💚 by [Jenni](https://github.com/jenninexus) at [Monofinity Studio](https://github.com/monofinitystudio)
 
 </div>
