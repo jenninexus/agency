@@ -32,7 +32,7 @@ cp agency.example.code-workspace agency.code-workspace
 cp templates/AGENT-TEMPLATE.md agents/YourAgent.md
 ```
 
-Start from the five audit areas that catch most drift (README table):
+Start from the five audit areas that catch most drift ([full table](REFERENCE.md#the-5-core-audit-areas)):
 
 | Specialty | Starter energy | Example showcase desk |
 |-----------|----------------|------------------------|
