@@ -1,7 +1,7 @@
 # DivineDesign — Layout & Page Architecture Agent
 
 Before project work, follow the [session source check](../docs/CONSUMERS.md#session-source-check)
-and the consumer's `storage/AGENCY.md`.
+and the consumer's Agency guide (`docs/AGENCY.md`, or `storage/docs/AGENCY.md` when that guide is private).
 
 **Role:** Chief Layout & Page Architecture Officer
 **Created:** January 25, 2026

@@ -11,7 +11,7 @@ Commit these when they are generic and reusable:
 - `.env.example` and other sanitized `.example` configs - documented variable names and placeholders.
 - `agents/*.md` - public-safe showcase or framework agents.
 - `templates/*.md` - reusable agent/profile templates.
-- `docs/*.md` - framework documentation (`ROADMAP.md` is the exception — gitignored).
+- `docs/*.md` - framework documentation (including `docs/AGENCY.md` for consumer setup; local planning stays in `Plans/`, which is gitignored).
 - `scripts/*` - generic audit helpers and MCP server code.
 - `projects/README.md` - explains the local override pattern only. Do **not** force-add `projects/<name>/` (including a project `README.md`).
 
@@ -31,14 +31,13 @@ Never commit these from your personal machine or a consuming project:
 - `audits/*` (except `.gitkeep`)
 - `agency.html`
 - `resources/README.local.md` — machine paths to more agent images / videos / Favs
-- `docs/ROADMAP.md` — local next-work (gitignored even though `docs/` is tracked)
-- `Plans/` — `_Active/` + `_Completed/` session checklists (gitignored; never push)
+- `Plans/` — `_active/`, `_complete/`, `_archive/`, and `Plans/ROADMAP.md` (gitignored; local/LAN only, never push)
 
 `npm run validate` checks the public examples and rejects tracked paths covered by the repository's
 ignore rules, including paths force-added to the index. Resolve assigned ports from the owning
 host's port authority and keep credentials in the host environment or credential store.
 
-Tracked framework docs are `GETTING-STARTED.md`, `ART-STYLE.md`, `AGENT-GUIDE.md`, `STUDIO-VOICE.md`, `WORKFLOW.md`, `SCHEDULE.md`, `CHARACTER-DISPLAY.md`, and this file. Planning files are not part of the clone.
+Tracked framework docs are `AGENCY.md`, `CONSUMERS.md`, `GETTING-STARTED.md`, `REFERENCE.md`, `ART-STYLE.md`, `AGENT-GUIDE.md`, `STUDIO-VOICE.md`, `WORKFLOW.md`, `SCHEDULE.md`, `CHARACTER-DISPLAY.md`, and this file. Planning files (`Plans/`) are not part of the clone.
 
 JenniNexus and Martian Games drafts, queues, devlogs, publishing records, campaign copy, and other personalized material belong in the private `socials` repository or another local/private owner. Do not copy them into this repository's `content/` tree. The validator rejects force-added `content/` paths unless they are below `content/examples/` or `content/templates/`.
 
@@ -143,7 +142,7 @@ tracked docs.
 
 | Repo | Role | Clone users | Private / local |
 |------|------|-------------|-----------------|
-| **this repo** (`jenninexus/agency`) | Framework agents + media masters | `docs/`, `agents/`, `resources/images/`, MCP + templates | `projects/`, `mcp.json`, `docs/ROADMAP.md`, `Plans/` |
+| **this repo** (`jenninexus/agency`) | Framework agents + media masters | `docs/`, `agents/`, `resources/images/`, MCP + templates | `projects/`, `mcp.json`, `Plans/` (incl. `Plans/ROADMAP.md`) |
 | `pdf-designer` | Résumé / PDF toolkit | public `docs/` + examples | vaults · bare commands |
 | `socials` | Drafts, webhooks, `:8777` previewer | generic `docs/` when public | IDs · `.env` · brand YAMLs (**private today**) |
 | `dashboard` | Dashboard seed kit | `docs/` · fictional sample data | `my-dashboard/` · `.env` |

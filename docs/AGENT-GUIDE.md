@@ -1,33 +1,18 @@
 # AI Agent Agency — Character Guide
 
-**Version:** 2.3
+**Version:** 2.4
 **Created:** January 22, 2026
-**Last Updated:** September 3, 2026
+**Last Updated:** December 19, 2026
 **Status:** Active — 7 public desks
 
-> **DOCUMENT ROLES:**
+> **DOCUMENT ROLES (SSOT):**
+> - **Character details & personality** → This file (`AGENT-GUIDE.md` — Character Bible)
 > - **Technical standards** → Individual agent `.md` files (`agents/*.md`)
-> - **Image prompts** → `agents/characters.yaml` (SSOT for AI image generation)
-> - **Character details** → This file (AGENT-GUIDE.md) — personality, visual style
-> - **Shared loft voice** → [`STUDIO-VOICE.md`](./STUDIO-VOICE.md) — what every agent shares + register map
-> - **Agent config** → local `mcp.json` (copy from `mcp.example.json`)
-> - **MCP server entry** → local `.vscode/mcp.json` (copy from `.vscode/mcp.example.json`)
-> - **Discord chat posters** → consuming bot `agency-profiles.json` (not this repo)
-
----
-
-## Integration
-
-### Configuration References
-
-The agent system is self-contained within `agents/` and connects to:
-
-| Config File | Purpose | Location |
-|-------------|---------|----------|
-| **mcp.json** | Agent schedule + metadata (local SSOT) | `mcp.json` |
-| **mcp-server.js** | MCP server — exposes agent tools to AI hosts | `scripts/mcp-server.js` |
-| **copilot-instructions.md** | GitHub Copilot auto-context | `.github/copilot-instructions.md` |
-| **characters.yaml** | AI portrait generation prompts | `agents/characters.yaml` (gitignored) |
+> - **Setup, MCP, file tree & universal rules** → [`GETTING-STARTED.md`](./GETTING-STARTED.md) · [`REFERENCE.md`](./REFERENCE.md)
+> - **Weekly audit schedule** → [`SCHEDULE.md`](./SCHEDULE.md)
+> - **Shared loft voice** → [`STUDIO-VOICE.md`](./STUDIO-VOICE.md)
+> - **Portrait art bible & prompts** → [`ART-STYLE.md`](./ART-STYLE.md) · local `agents/characters.yaml` (gitignored)
+> - **Consumer submodule & `AGENCY.md` pattern** → [`CONSUMERS.md`](./CONSUMERS.md) · [`AGENCY.md`](./AGENCY.md)
 
 ---
 
@@ -410,25 +395,6 @@ Intense, technically obsessive lone wolf who bleeds his VR/game project. Built t
 
 ---
 
-## Weekly Schedule Quick Reference
-
-```
-┌──────────────┬──────────────┬─────────────────────────────────────────┬─────────────────┐
-│ Day          │ Agent        │ Focus                                   │ Time of Day     │
-├──────────────┼──────────────┼─────────────────────────────────────────┼─────────────────┤
-│ Monday       │ Vidette      │ Video grids, playlists, media embeds        │ Golden Sunset   │
-│ Tuesday      │ Bloggie      │ Blog posts, tags, share buttons             │ Warm Afternoon  │
-│ Wednesday    │ GraphViz     │ Theme consistency, colors, glass effects    │ Blue Twilight   │
-│ Thursday     │ GamerGirl    │ Game pages, platform CTAs, heroes           │ Prime Time      │
-│ Friday       │ DivineDesign │ Layout review, template consistency, UX     │ Dawn Sunrise    │
-│ Friday PM    │ ALL          │ Implementation, fix audit failures          │ —               │
-│ Saturday     │ Metrica      │ SEO, PageSpeed, JSON-LD, crawl health       │ Late Night      │
-│ Sunday       │ Vixel        │ Game project site audit                     │ Deep Night      │
-└──────────────┴──────────────┴─────────────────────────────────────────┴─────────────────┘
-```
-
----
-
 ## Agent Collaboration Matrix
 
 | Scenario | Lead Agent | Support | What to Check |
@@ -444,63 +410,6 @@ Intense, technically obsessive lone wolf who bleeds his VR/game project. Built t
 
 ---
 
-## File Structure
-
-```
-agency/
-├── README.md                          ← Project intro + showcase roster
-├── agents/                            ← Showcase agent profiles
-│   ├── characters.yaml                ← AI image prompts (gitignored)
-│   ├── Vidette.md
-│   ├── Bloggie.md
-│   ├── GraphViz.md
-│   ├── GamerGirl.md
-│   ├── DivineDesign.md
-│   ├── Metrica.md
-│   └── Vixel.md
-├── docs/                              ← Framework documentation
-│   ├── AGENT-GUIDE.md                 ← This file
-│   ├── ART-STYLE.md                   ← Penthouse aesthetic + portrait conventions
-│   ├── SCHEDULE.md                    ← Weekly audit cadence template
-│   └── WORKFLOW.md                    ← Edit + MCP + submodule sync guide
-├── templates/
-│   └── AGENT-TEMPLATE.md              ← Blank agent profile template
-├── examples/
-│   ├── StyleGuard.md                  ← Full working example agent
-│   └── AgentRoster.md                 ← Example team roster doc
-└── resources/images/agents/           ← 1×1 + 16×9 webp per desk
-    ├── vidette-1x1.webp
-    ├── bloggie-1x1.webp
-    ├── graphviz-1x1.webp
-    ├── gamergirl-1x1.webp
-    ├── divinedesign-1x1.webp
-    ├── metrica-1x1.webp
-    └── vixel-1x1.webp
-```
-
----
-
-## Framework Standards
-
-All agents enforce these universal rules (project-specific rules live in each agent's `.md`):
-
-1. **No white backgrounds** — light mode minimum: lavender (`#F9F3FB`)
-2. **CSS variables over hex codes** — theme-aware always
-3. **No inline styles** — all styling via CSS classes
-4. **Test both themes** — light and dark mode verification
-5. **Document changes** — update agent changelog
-6. **Run audits** — scripts exist for a reason
-
----
-
-## Future Agents (Planned)
-
-| Agent | Role | Specialty | Status |
-|-------|------|-----------|--------|
-| **Codex** | Build System & DevOps | build scripts, deploy pipeline, optimization | Planned |
-| **Tagster** | Tag System Specialist | taxonomy, tag filtering, metadata | Planned |
-| **Linklord** | External Links & APIs | API integrations, link validation | Planned |
-
----
+For the weekly audit schedule, repository file tree, universal rules, and planned future desks, see [`SCHEDULE.md`](./SCHEDULE.md) and [`REFERENCE.md`](./REFERENCE.md).
 
 *"We don't cut corners. We optimize them."*

@@ -88,7 +88,7 @@
       "specialty": ["SEO metadata", "JSON-LD", "Core Web Vitals", "PageSpeed", "sitemap"],
       "audit_day": "Saturday",
       "audit_script": "scripts/audit-template.ps1",
-      "ssot_docs": ["examples/seo-command.md"],
+      "ssot_docs": ["examples/SEO.md"],
       "key_files": ["includes/head.php", "sitemap.xml"],
       "portrait_dir": "resources/images/agents/",
       "claude_skill": null

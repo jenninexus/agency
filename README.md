@@ -36,7 +36,7 @@ Then ask your AI tool: `@YourAgent.md, review this page`. Your `mcp.json` stays 
 |---|---|
 | [Getting started](docs/GETTING-STARTED.md) | The full walk from template to your first agent |
 | [Framework reference](docs/REFERENCE.md) | Audit areas, configuration, editor and MCP setup, project structure |
-| [Use it inside another repo](docs/CONSUMERS.md) | Read-only submodule, your own overlays, updates |
+| [Use it inside another repo](docs/CONSUMERS.md) · [Consumer `AGENCY.md` pattern](docs/AGENCY.md) | Read-only submodule, per-project `AGENCY.md` guide, overlays, updates |
 | [Character guide](docs/AGENT-GUIDE.md) · [Art style](docs/ART-STYLE.md) · [Studio voice](docs/STUDIO-VOICE.md) | Personality, portraits and how the team talks |
 | [Weekly schedule](docs/SCHEDULE.md) · [Example agent](examples/StyleGuard.md) | Who checks what, and a finished profile |
 

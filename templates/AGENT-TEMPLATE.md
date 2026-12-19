@@ -7,7 +7,8 @@
 **Weekly Audit Day:** [Day]
 
 For an existing public desk, use the overlay template. Start each session at the project's
-`storage/AGENCY.md` and follow the Agency consumer contract's session source check.
+Agency guide (`docs/AGENCY.md`, or `storage/docs/AGENCY.md` when private) and follow the
+Agency consumer contract's session source check.
 Project profiles and audit results belong in the owning project. The populated `mcp.json`
 holds registry entries; `.vscode/mcp.json` holds only the MCP server configuration.
 

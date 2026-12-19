@@ -270,18 +270,40 @@ function overlay() {
   console.log(`created ${target}\nFill in only what differs from agents/${agent}.md — the public desk stays the base.`);
 }
 
+function agencyPointers() {
+  const storage = dirname(subPath);
+  const candidates = [
+    'docs/AGENCY.md',
+    join('storage', 'docs', 'AGENCY.md'),
+    join(storage, 'AGENCY.md'),
+  ];
+  const seen = new Set();
+  const found = [];
+  for (const rel of candidates) {
+    const key = rel.replaceAll('\\', '/');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    if (existsSync(join(root, rel))) found.push(rel.replaceAll('\\', '/'));
+  }
+  return found;
+}
+
 function review() {
   if (!project || !/^[a-z0-9][a-z0-9._-]*$/i.test(project)) fail('Pass a valid --project slug.');
   const storage = dirname(subPath);
-  const pointer = join(storage, 'AGENCY.md');
+  const found = agencyPointers();
+  if (!found.length) {
+    fail('Missing project Agency guide. Add docs/AGENCY.md when the guide can be public, or storage/docs/AGENCY.md when it names private paths. Older checkouts may still use storage/AGENCY.md beside the submodule.');
+  }
+  const pointer = found[0];
   const projectGuide = `projects/${project}/README.md`;
   const guide = join(subPath, projectGuide);
-  const guideLink = `${basename(subPath)}/${projectGuide}`;
-  if (!existsSync(join(root, pointer))) fail(`Missing project entry point: ${pointer}`);
-  if (!readFileSync(join(root, pointer), 'utf8').includes(`(${guideLink})`)) {
-    fail(`${pointer} must link to ${guideLink}.`);
+  const marker = projectGuide;
+  if (!readFileSync(join(root, pointer), 'utf8').includes(marker)) {
+    fail(`${pointer} must link to the overlay guide (a path containing ${marker}).`);
   }
   if (!existsSync(join(root, guide))) fail(`Missing project Agency guide: ${guide}`);
+  if (found.length > 1) console.log(`Also found: ${found.slice(1).join(', ')}. Review uses ${pointer}.`);
 
   const since = opt('since');
   const base = since

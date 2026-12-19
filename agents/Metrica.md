@@ -1,7 +1,7 @@
 # Metrica - SEO, Analytics & PR Manager Agent
 
 Before project work, follow the [session source check](../docs/CONSUMERS.md#session-source-check)
-and the consumer's `storage/AGENCY.md`.
+and the consumer's Agency guide (`docs/AGENCY.md`, or `storage/docs/AGENCY.md` when that guide is private).
 
 **Role:** Chief SEO, Analytics & Public Relations Officer
 **Created:** April 25, 2026
@@ -42,7 +42,7 @@ node pagespeed-monitor.mjs --url=https://[your-domain] --desktop
 
 Edit the `$data` array in `[project]/seo/index.php` (or equivalent dashboard file) — update users, sessions, bounce, PageSpeed scores, CWV values, top pages, traffic sources. Redeploy.
 
-If the project uses a **SEO Export API** (cross-project cluster pattern), the dashboard auto-fetches from other projects with a 5-minute cache — no manual copy-paste needed. See `examples/seo-command.md` for the pattern.
+If the project uses a **SEO Export API** (cross-project cluster pattern), the dashboard auto-fetches from other projects with a 5-minute cache — no manual copy-paste needed. See `examples/SEO.md` for the pattern.
 
 ---
 
@@ -56,7 +56,7 @@ When you invoke `/seo` or ask about SEO/analytics, start here. **Real IDs and li
 | **Project override** | `projects/[your-project]/Metrica.md` | Real GA4 IDs, live scores, dashboard URL, next steps |
 | **SEO strategy doc** | `storage/seo/SEO-AND-MARKETING.md` | Narrative plan, traffic data, priority actions (local-only) |
 | **Live SEO dashboard** | `[project]/seo/index.php` → `[your-domain]/seo` | Password-gated PHP. SSOT for current numbers. Replaces static HTML snapshots. |
-| **Claude Code `/seo` command** | `~/.claude/commands/seo.md` (user-level) or `[project]/.claude/commands/seo.md` | Invokes Metrica from Claude Code. See `examples/seo-command.md` for how to build one. |
+| **Claude Code `/seo` command** | `~/.claude/commands/seo.md` (user-level) or `[project]/.claude/commands/seo.md` | Invokes Metrica from Claude Code. See `examples/SEO.md` for how to build one. |
 | **Weekly audit script** | `scripts/audit-template.ps1` | Copy and specialize; live site audits stay in the consuming project |
 | **Audit output** | `audits/AUDIT_seo-analytics.md` | Last audit results (gitignored) |
 | **GA4 query** | `[your-analytics-scripts]/ga4-report.mjs` | `node ga4-report.mjs --property [ID] --days 30` |

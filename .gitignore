@@ -55,8 +55,9 @@ docs/ROADMAP.md
 docs/PLANS.md
 docs/NOTES.md
 
-# Session plans (same as socials / pdf-designer local planning). Never push.
-# Use Plans/_Active/ + Plans/_Completed/ + docs/ROADMAP.md instead of a live yaml log.
+# Session plans and local roadmap (same as socials / pdf-designer local planning).
+# Never push to GitHub; share only across local network.
+# Convention: Plans/_active/, Plans/_complete/, Plans/_archive/, Plans/ROADMAP.md
 Plans/
 
 # Local Foam knowledge graph config

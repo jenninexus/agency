@@ -133,7 +133,9 @@ bot), do not keep two overlays that drift apart:
 
 ### Session source check
 
-Start at the consumer's `storage/AGENCY.md`. Keep it as a pointer to
+Start at the consumer's Agency guide: `docs/AGENCY.md` when the guide can be public, or
+`storage/docs/AGENCY.md` when it names private paths (see [`AGENCY.md`](AGENCY.md); older
+checkouts may still keep `storage/AGENCY.md` beside the submodule). Keep it as a pointer to
 `storage/agency/projects/<project>/README.md`, which names the project's actual profiles,
 governing docs (`docs/`, `storage/docs/`, or their established equivalent), private
 configuration, theme-kit profile when used, and owning audit commands. A local-reference
